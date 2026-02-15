@@ -1,10 +1,13 @@
-# نمایشگاه خودرو
+# سیستم مدیریت نمایشگاه خودرو
 
-برنامه مدیریت نمایشگاه خودرو با Python + Tkinter + SQL Server
+برنامه دسکتاپ برای مدیریت برند، مدل، خودرو، مشتری، کارمند و ثبت فروش
 
-## فایل اصلی
-- car.py
+## تکنولوژی‌ها
+- Python + Tkinter
+- SQL Server + pyodbc
+- Pillow (برای تصاویر)
 
-## اجرا
-```bash
-python car.py
+## نحوه اجرا
+1. SQL Server را آماده کنید
+2. pip install pyodbc pillow
+3. python car.py
